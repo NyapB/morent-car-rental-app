@@ -1,0 +1,108 @@
+
+/* ==========================
+   HEADER - MOBILE FIRST
+========================== */
+
+.nav-bar-top {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+        "logo profile"
+        "search search";
+
+    align-items: center;
+    gap: 20px 12px;
+
+    width: 100%;
+    padding: 20px 16px;
+    background-color: var(--white-color);
+}
+
+/* LOGO */
+
+.nav-logo {
+    grid-area: logo;
+}
+
+.nav-logo img {
+    width: 108px;
+    height: auto;
+}
+
+/* SEARCH BAR */
+
+.nav-top-middle {
+    grid-area: search;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+    height: 48px;
+    padding: 0 14px;
+
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background-color: var(--white-color);
+}
+
+.nav-top-middle button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+}
+
+.nav-top-middle button img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.nav-top-middle input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    font-size: 13px;
+    color: var(--heading-color);
+}
+
+.nav-top-middle input::placeholder {
+    color: var(--muted-color);
+}
+
+/* RIGHT NAVIGATION */
+
+.nav-top-right {
+    display: contents;
+}
+
+/* Hide extra icons on mobile */
+
+.nav-top-right button {
+    display: none;
+}
+
+/* Profile picture */
+
+.nav-top-right a {
+    grid-area: profile;
+    justify-self: end;
+}
+
+.nav-top-right a img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
