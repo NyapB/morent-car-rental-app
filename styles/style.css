@@ -5,13 +5,9 @@
 .nav-bar-top {
   display: grid;
   grid-template-columns: 1fr auto;
-  grid-template-areas:
-    "logo profile"
-    "search search";
-
+  grid-template-areas: "logo profile" "search search";
   align-items: center;
   gap: 20px 12px;
-
   width: 100%;
   padding: 20px 16px;
   background-color: var(--white-color);
@@ -32,15 +28,12 @@
 
 .nav-top-middle {
   grid-area: search;
-
   display: flex;
   align-items: center;
   gap: 10px;
-
   width: 100%;
   height: 48px;
   padding: 0 14px;
-
   border: 1px solid var(--border-color);
   border-radius: 10px;
   background-color: var(--white-color);
@@ -50,7 +43,6 @@
   display: flex;
   align-items: center;
   justify-content: center;
-
   border: none;
   background: transparent;
   padding: 0;
@@ -67,11 +59,9 @@
   flex: 1;
   min-width: 0;
   height: 100%;
-
   border: none;
   outline: none;
   background: transparent;
-
   font-size: 13px;
   color: var(--heading-color);
 }
@@ -87,13 +77,11 @@
 }
 
 /* Hide extra icons on mobile */
-
 .nav-top-right button {
   display: none;
 }
 
 /* Profile picture */
-
 .nav-top-right a {
   grid-area: profile;
   justify-self: end;
