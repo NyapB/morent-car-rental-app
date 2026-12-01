@@ -74,93 +74,75 @@
         </div> -->
       </section>
 
-<section class="booking-section">
-
-    <!-- PICK-UP -->
-    <div class="booking-card">
-
-        <div class="booking-heading">
-            <img 
-                src="assets/icons/mark.png" 
-                alt=""
-                class="booking-mark"
-            >
+      <section class="booking-section">
+        <!-- PICK-UP -->
+        <div class="booking-card">
+          <div class="booking-heading">
+            <img src="assets/icons/mark.png" alt="" class="booking-mark" />
             <h3>Pick-Up</h3>
+          </div>
+
+          <div class="booking-fields">
+            <div class="booking-field">
+              <label for="pickup-location">Locations</label>
+              <select id="pickup-location" name="pickup-location">
+                <option value="">Select your city</option>
+                <option value="douala">Douala</option>
+                <option value="yaounde">Yaounde</option>
+                <option value="buea">Buea</option>
+              </select>
+            </div>
+
+            <div class="booking-field">
+              <label for="pickup-date">Date</label>
+              <input type="date" id="pickup-date" name="pickup-date" />
+            </div>
+
+            <div class="booking-field">
+              <label for="pickup-time">Time</label>
+              <input type="time" id="pickup-time" name="pickup-time" />
+            </div>
+          </div>
         </div>
 
-        <div class="booking-fields">
-
-            <div class="booking-field">
-                <label for="pickup-location">Locations</label>
-                <select id="pickup-location" name="pickup-location">
-                    <option value="">Select your city</option>
-                    <option value="douala">Douala</option>
-                    <option value="yaounde">Yaounde</option>
-                    <option value="buea">Buea</option>
-                </select>
-            </div>
-
-            <div class="booking-field">
-                <label for="pickup-date">Date</label>
-                <input type="date" id="pickup-date" name="pickup-date">
-            </div>
-
-            <div class="booking-field">
-                <label for="pickup-time">Time</label>
-                <input type="time" id="pickup-time" name="pickup-time">
-            </div>
-
-        </div>
-    </div>
-
-    <!-- SWITCH ICON -->
-    <div class="booking-swap">
-        <img 
-            src="assets/icons/Switch.png" 
+        <!-- SWITCH ICON -->
+        <div class="booking-swap">
+          <img
+            src="assets/icons/Switch.png"
             alt="Switch pick-up and drop-off"
-        >
-    </div>
+          />
+        </div>
 
-    <!-- DROP-OFF -->
-    <div class="booking-card">
-
-        <div class="booking-heading">
-            <img 
-                src="assets/icons/mark.png" 
-                alt=""
-                class="booking-mark"
-            >
+        <!-- DROP-OFF -->
+        <div class="booking-card">
+          <div class="booking-heading">
+            <img src="assets/icons/mark.png" alt="" class="booking-mark" />
             <h3>Drop-Off</h3>
+          </div>
+
+          <div class="booking-fields">
+            <div class="booking-field">
+              <label for="dropoff-location">Locations</label>
+              <select id="dropoff-location" name="dropoff-location">
+                <option value="">Select your city</option>
+                <option value="douala">Douala</option>
+                <option value="yaounde">Yaounde</option>
+                <option value="buea">Buea</option>
+              </select>
+            </div>
+
+            <div class="booking-field">
+              <label for="dropoff-date">Date</label>
+              <input type="date" id="dropoff-date" name="dropoff-date" />
+            </div>
+
+            <div class="booking-field">
+              <label for="dropoff-time">Time</label>
+              <input type="time" id="dropoff-time" name="dropoff-time" />
+            </div>
+          </div>
         </div>
-
-        <div class="booking-fields">
-
-            <div class="booking-field">
-                <label for="dropoff-location">Locations</label>
-                <select id="dropoff-location" name="dropoff-location">
-                    <option value="">Select your city</option>
-                    <option value="douala">Douala</option>
-                    <option value="yaounde">Yaounde</option>
-                    <option value="buea">Buea</option>
-                </select>
-            </div>
-
-            <div class="booking-field">
-                <label for="dropoff-date">Date</label>
-                <input type="date" id="dropoff-date" name="dropoff-date">
-            </div>
-
-            <div class="booking-field">
-                <label for="dropoff-time">Time</label>
-                <input type="time" id="dropoff-time" name="dropoff-time">
-            </div>
-
-        </div>
-    </div>
-
-</section>
-
-
+      </section>
     </main>
   </body>
 </html>
