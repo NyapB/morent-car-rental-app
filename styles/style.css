@@ -55,6 +55,12 @@
   object-fit: contain;
 }
 
+.car-spec img {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+}
+
 .favorite-btn img {
   width: 18px;
   height: 18px;
@@ -70,12 +76,6 @@
 .nav-top-middle button img {
   width: 20px;
   height: 20px;
-  object-fit: contain;
-}
-
-.car-spec img {
-  width: 14px;
-  height: 14px;
   object-fit: contain;
 }
 
