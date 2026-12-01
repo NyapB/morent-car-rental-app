@@ -183,3 +183,150 @@
     max-width: 300px;
   }
 }
+
+/* BOOKING SECTION - MOBILE FIRST */
+
+.booking-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 7px 27px 0;
+  background-color: var(--background-color);
+}
+
+.booking-card {
+  width: 100%;
+  min-height: 80px;
+  padding: 10px 11px;
+  background-color: var(--white-color);
+  border-radius: 8px;
+}
+
+.booking-heading {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.booking-mark {
+  width: 11px;
+  height: 11px;
+  object-fit: contain;
+}
+
+.booking-heading h3 {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--heading-color);
+}
+
+.booking-fields {
+  display: grid;
+  grid-template-columns: 1.2fr 1.2fr 0.8fr;
+}
+
+.booking-field {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  padding-left: 9px;
+  border-left: 1px solid #e8edf5;
+}
+
+.booking-field:first-child {
+  padding-left: 0;
+  border-left: none;
+}
+
+.booking-field label {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--heading-color);
+}
+
+.booking-field select,
+.booking-field input {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--muted-color);
+  font-size: 8px;
+  appearance: none;
+}
+
+.booking-swap {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: var(--primary-color);
+  border-radius: 8px;
+  box-shadow: 0 5px 12px rgba(53, 99, 233, 0.25);
+}
+
+.booking-swap img {
+  width: 19px;
+  height: 19px;
+  object-fit: contain;
+}
+
+/* TABLET AND DESKTOP */
+@media screen and (min-width: 768px) {
+  .booking-section {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 5%;
+  }
+
+  .booking-card {
+    flex: 1;
+    min-height: 100px;
+    padding: 20px;
+  }
+
+  .booking-heading {
+    margin-bottom: 18px;
+  }
+
+  .booking-heading h3 {
+    font-size: 14px;
+  }
+
+  .booking-fields {
+    gap: 10px;
+  }
+
+  .booking-field label {
+    font-size: 13px;
+  }
+
+  .booking-field select,
+  .booking-field input {
+    font-size: 11px;
+  }
+
+  .booking-swap {
+    position: static;
+    transform: none;
+    flex-shrink: 0;
+  }
+  
+  .booking-swap img {
+    width: 15px;
+    height: 15px;
+    object-fit: contain;
+  }
+}
