@@ -544,186 +544,285 @@
 ============================== */
 
 .recommendation-section {
-    width: 100%;
-    padding: 20px 16px;
-    background-color: var(--background-color);
+  width: 100%;
+  padding: 20px 16px;
+  background-color: var(--background-color);
 }
 
 /* SECTION HEADING */
 
 .recommendation-section .section-heading {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
 }
 
 .recommendation-section .section-heading h2 {
-    color: var(--text-color);
-    font-size: 16px;
-    font-weight: 600;
+  color: var(--text-color);
+  font-size: 16px;
+  font-weight: 600;
 }
 
 .recommendation-section .section-heading a {
-    color: var(--primary-color);
-    font-size: 12px;
-    font-weight: 600;
+  color: var(--primary-color);
+  font-size: 12px;
+  font-weight: 600;
 }
 
 /* CAR LIST - ONE CARD UNDER ANOTHER */
 
 .recommendation-car-list {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
 /* INDIVIDUAL CAR CARD */
 
 .recommendation-car-list .car-card {
-    width: 100%;
-    min-width: 0;
-    padding: 16px;
-    background-color: var(--white-color);
-    border-radius: 10px;
+  width: 100%;
+  min-width: 0;
+  padding: 16px;
+  background-color: var(--white-color);
+  border-radius: 10px;
 }
 
 /* CARD TOP: NAME, TYPE AND FAVOURITE ICON */
 
 .recommendation-car-list .car-card-top {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    margin-bottom: 16px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 16px;
 }
 
 .recommendation-car-list .car-card-top h3 {
-    color: var(--heading-color);
-    font-size: 16px;
-    font-weight: 700;
-    line-height: 1.4;
+  color: var(--heading-color);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
 }
 
 .recommendation-car-list .car-card-top p {
-    color: var(--muted-color);
-    font-size: 12px;
-    font-weight: 500;
-    margin-top: 4px;
+  color: var(--muted-color);
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 4px;
 }
 
 /* FAVOURITE BUTTON */
 
 .recommendation-car-list .favorite-btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0;
-    border: none;
-    background: transparent;
-    cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
 }
 
 .recommendation-car-list .favorite-btn img {
-    width: 20px;
-    height: 20px;
-    object-fit: contain;
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
 }
 
 /* CAR IMAGE */
 
 .recommendation-car-list .car-image {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    height: 110px;
-    margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 110px;
+  margin-bottom: 16px;
 }
 
 .recommendation-car-list .car-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 /* CAR SPECIFICATIONS */
 
 .recommendation-car-list .car-specifications {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 20px;
 }
 
 .recommendation-car-list .car-spec {
-    display: flex;
-    align-items: center;
-    gap: 5px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
 }
 
 .recommendation-car-list .car-spec img {
-    width: 16px;
-    height: 16px;
-    object-fit: contain;
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
 }
 
 .recommendation-car-list .car-spec span {
-    color: var(--text-color);
-    font-size: 11px;
-    font-weight: 500;
-    white-space: nowrap;
+  color: var(--text-color);
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
 }
 
 /* CARD BOTTOM: PRICE AND RENTAL BUTTON */
 
 .recommendation-car-list .car-card-bottom {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
 }
 
 /* CURRENT PRICE */
 
 .recommendation-car-list .car-price {
-    color: var(--heading-color);
-    font-size: 16px;
-    font-weight: 700;
-    line-height: 1.4;
+  color: var(--heading-color);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
 }
 
 /* PRICE PER DAY */
 
 .recommendation-car-list .car-price span {
-    color: var(--muted-color);
-    font-size: 12px;
-    font-weight: 500;
+  color: var(--muted-color);
+  font-size: 12px;
+  font-weight: 500;
 }
 
 /* PREVIOUS PRICE */
 
 .recommendation-car-list .car-price del {
-    display: block;
-    color: var(--muted-color);
-    font-size: 11px;
-    font-weight: 500;
-    margin-top: 2px;
+  display: block;
+  color: var(--muted-color);
+  font-size: 11px;
+  font-weight: 500;
+  margin-top: 2px;
 }
 
 /* RENTAL BUTTON */
-
 .recommendation-car-list .rent-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 10px 14px;
-    background-color: var(--primary-color);
-    color: var(--white-color);
-    border: none;
-    border-radius: 5px;
-    font-size: 12px;
-    font-weight: 600;
-    text-align: center;
-    white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 14px;
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+.main-footer {
+  width: 100%;
+  padding: 30px 22px 18px;
+  background-color: var(--white-color);
+}
+
+/* FOOTER BRAND */
+
+.footer-brand {
+  margin-bottom: 36px;
+}
+
+.footer-logo {
+  display: inline-block;
+  color: var(--primary-color);
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.footer-brand p {
+  max-width: 250px;
+  color: var(--muted-color);
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+/* FOOTER LINKS */
+
+.footer-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 20px;
+  row-gap: 32px;
+}
+
+/* EACH FOOTER COLUMN */
+
+.footer-column h3 {
+  color: var(--heading-color);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.footer-column ul {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li a {
+  color: var(--muted-color);
+  font-size: 12px;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+/* COMMUNITY */
+
+.footer-community {
+  grid-column: 1;
+}
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+  margin-top: 38px;
+}
+
+.footer-legal {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.footer-legal a {
+  color: var(--heading-color);
+  font-size: 9px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* COPYRIGHT */
+
+.copyright {
+  color: var(--heading-color);
+  font-size: 9px;
+  font-weight: 500;
 }
