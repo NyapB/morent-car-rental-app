@@ -362,3 +362,34 @@
   text-align: center;
   white-space: nowrap;
 }
+
+.show-more-cars {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 35px;
+    width: 100%;
+    padding: 20px 16px 30px;
+    background-color: var(--secondary-100);
+}
+
+.show-more-cars .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: right;
+    padding: 10px 20px;
+    background-color: var(--primary-500);
+    color: var(--white);
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.show-more-cars span {
+    color: var(--secondary-300);
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+}
