@@ -60,6 +60,12 @@
   object-fit: contain;
 }
 
+.footer-logo img {
+  width: 110px;
+  height: auto;
+  object-fit: contain;
+}
+
 .nav-top-middle button img {
   width: 20px;
   height: 20px;
@@ -228,6 +234,15 @@
   border-radius: 10px;
 }
 
+.footer-brand p {
+  max-width: 250px;
+  color: var(--secondary-400);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
 /* CAR NAME AND CATEGORY */
 
 .recommendation-car-list .car-card-top {
@@ -235,6 +250,13 @@
   align-items: flex-start;
   justify-content: space-between;
   margin-bottom: 16px;
+}
+
+.footer-column h3 {
+  margin-bottom: 16px;
+  color: var(--secondary-500);
+  font-size: 16px;
+  font-weight: 600;
 }
 
 .recommendation-car-list .car-card-top h3 {
@@ -308,6 +330,13 @@
   width: 16px;
   height: 16px;
   object-fit: contain;
+}
+
+.show-more-cars span {
+  color: var(--secondary-300);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
 }
 
 .recommendation-car-list .car-spec span {
@@ -387,13 +416,6 @@
   white-space: nowrap;
 }
 
-.show-more-cars span {
-  color: var(--secondary-300);
-  font-size: 12px;
-  font-weight: 500;
-  white-space: nowrap;
-}
-
 /* FOOTER SECTION */
 
 .main-footer {
@@ -413,21 +435,6 @@
   margin-bottom: 14px;
 }
 
-.footer-logo img {
-  width: 110px;
-  height: auto;
-  object-fit: contain;
-}
-
-.footer-brand p {
-  max-width: 250px;
-  color: var(--secondary-400);
-  font-family: "Plus Jakarta Sans", sans-serif;
-  font-size: 12px;
-  font-weight: 400;
-  line-height: 1.8;
-}
-
 /* FOOTER LINKS */
 
 .footer-links {
@@ -437,19 +444,20 @@
   row-gap: 32px;
 }
 
-.footer-column h3 {
-  margin-bottom: 16px;
-  color: var(--secondary-500);
-  font-size: 16px;
-  font-weight: 600;
-}
-
 .footer-column ul {
   display: flex;
   flex-direction: column;
   gap: 12px;
   padding: 0;
   list-style: none;
+}
+
+.footer-legal a {
+  color: var(--secondary-500);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
 }
 
 .footer-column ul li a {
@@ -480,14 +488,6 @@
   width: 100%;
   gap: 12px;
   margin-bottom: 18px;
-}
-
-.footer-legal a {
-  color: var(--secondary-500);
-  font-size: 11px;
-  font-weight: 600;
-  white-space: nowrap;
-  text-decoration: none;
 }
 
 .copyright {
