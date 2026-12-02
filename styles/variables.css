@@ -92,36 +92,69 @@
   --font-secondary: "Inter", sans-serif;
 }
 
-/* CSS RESET */
-
+/* GLOBAL STYLES */
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 html {
-  scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
 
 body {
-  font-family: var(--font-family);
-  background-color: var(--background-color);
-  color: var(--text-color);
-  line-height: 1.5;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--secondary-100);
+    color: var(--secondary-400);
+    line-height: 1.5;
 }
 
 img {
-  max-width: 100%;
-  display: block;
-}
-
-button,
-input {
-  font: inherit;
+    max-width: 100%;
+    display: block;
 }
 
 a {
-  text-decoration: none;
-  color: inherit;
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+/* PRIMARY BUTTON */
+.rental-btn,
+.rent-btn {
+    background-color: var(--primary-500);
+    color: var(--white);
+}
+
+/* SECONDARY BUTTON */
+.secondary-btn {
+    background-color: var(--information-500);
+    color: var(--white);
+}
+
+/* HEADINGS */
+h1,
+h2,
+h3,
+h4 {
+    color: var(--secondary-500);
+}
+
+/* MUTED TEXT */
+p {
+    color: var(--secondary-400);
+}
+
+/* BORDERS */
+input,
+select,
+.booking-card {
+    border-color: var(--secondary-200);
 }
