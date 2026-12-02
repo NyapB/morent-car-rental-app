@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Morent Car Rental</title>
+    <title>Category</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,5 +13,45 @@
     <link rel="stylesheet" href="styles/category.css" />
     <link rel="stylesheet" href="styles/variables.css">
   </head>
-  <body></body>
+  <body>
+    <header class="nav-bar-top">
+      <!-- logo -->
+      <div class="nav-logo">
+        <a href="index.html">
+          <img src="assets/icons/Logo.png" alt="Morent logo"
+        /></a>
+      </div>
+      <!-- Search bar-->
+      <form class="nav-top-middle" role="search" action="#" method="get">
+        <button type="submit" aria-label="Search">
+          <img src="assets/icons/search-normal.png" alt="" />
+        </button>
+
+        <input
+          type="search"
+          placeholder="search something here"
+          aria-label="search for a car"
+          name="search"
+        />
+        <button type="button" aria-label="filters">
+          <img src="assets/icons/filter.png" alt="" />
+        </button>
+      </form>
+      <!-- right navigation icons -->
+      <nav class="nav-top-right" aria-label="User navigation">
+        <button type="button" aria-label="Favorites">
+          <img src="assets/icons/Like.png" alt="" />
+        </button>
+        <button type="button" aria-label="Notifications">
+          <img src="assets/icons/Notification.png" alt="" />
+        </button>
+        <button type="button" aria-label="Settings">
+          <img src="assets/icons/Settings.png" alt="" />
+        </button>
+        <a href="#" aria-label="User Profile">
+          <img src="assets/images/Profil.png" alt="" />
+        </a>
+      </nav>
+    </header>
+  </body>
 </html>
