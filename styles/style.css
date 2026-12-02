@@ -1,0 +1,943 @@
+/* ==========================
+   HEADER - MOBILE FIRST
+========================== */
+
+.nav-bar-top {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: "logo profile" "search search";
+  align-items: center;
+  gap: 20px 12px;
+  width: 100%;
+  padding: 20px 16px;
+  background-color: var(--white-color);
+}
+
+/* LOGO */
+
+.nav-logo {
+  grid-area: logo;
+}
+
+.nav-logo img {
+  width: 108px;
+  height: auto;
+}
+
+/* SEARCH BAR */
+
+.nav-top-middle {
+  grid-area: search;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background-color: var(--white-color);
+}
+
+.nav-top-middle button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+.booking-swap img {
+  width: 19px;
+  height: 19px;
+  object-fit: contain;
+}
+
+.car-spec img {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+}
+
+.favorite-btn img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.car-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.nav-top-middle button img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.nav-top-middle input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 13px;
+  color: var(--heading-color);
+}
+
+.nav-top-middle input::placeholder {
+  color: var(--muted-color);
+}
+
+/* RIGHT NAVIGATION */
+
+.nav-top-right {
+  display: contents;
+}
+
+/* Hide extra icons on mobile */
+.nav-top-right button {
+  display: none;
+}
+
+/* Profile picture */
+.nav-top-right a {
+  grid-area: profile;
+  justify-self: end;
+}
+
+.nav-top-right a img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* HERO SECTION */
+
+.first-main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 20px 16px;
+}
+
+/* FIRST HERO CARD */
+
+.hero-card {
+  background: url("../assets/images/BG.png");
+  background-color: #3563e9;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 300px;
+  padding: 20px;
+  border-radius: 10px;
+  color: #fff;
+}
+
+/* HERO TEXT */
+
+.hero-card h1,
+.hero-card-secondary h2 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  max-width: 250px;
+  margin-bottom: 12px;
+}
+
+.hero-card p,
+.hero-card-secondary p {
+  font-size: 13px;
+  line-height: 1.6;
+  max-width: 250px;
+  margin-bottom: 20px;
+}
+
+/* RENTAL BUTTON */
+
+.rental-btn {
+  display: inline-block;
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  padding: 10px 18px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* SECOND CARD BUTTON */
+
+.hero-card-secondary .rental-btn {
+  background-color: var(--secondary-color);
+}
+
+/* TABLET AND DESKTOP */
+
+@media screen and (min-width: 768px) {
+  .first-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    padding: 32px 5%;
+  }
+
+  .hero-card,
+  .hero-card-secondary {
+    min-height: 360px;
+    padding: 24px;
+    background-position: center bottom;
+  }
+
+  .hero-card h1,
+  .hero-card-secondary h2 {
+    font-size: 28px;
+    max-width: 300px;
+  }
+
+  .hero-card p,
+  .hero-card-secondary p {
+    font-size: 14px;
+    max-width: 300px;
+  }
+}
+
+/* BOOKING SECTION - MOBILE FIRST */
+
+.booking-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 7px 27px 0;
+  background-color: var(--background-color);
+}
+
+.booking-card {
+  width: 100%;
+  min-height: 80px;
+  padding: 10px 11px;
+  background-color: var(--white-color);
+  border-radius: 8px;
+}
+
+.booking-heading {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.booking-mark {
+  width: 11px;
+  height: 11px;
+  object-fit: contain;
+}
+
+.booking-heading h3 {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--heading-color);
+}
+
+.booking-fields {
+  display: grid;
+  grid-template-columns: 1.2fr 1.2fr 0.8fr;
+}
+
+.booking-field {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  padding-left: 9px;
+  border-left: 1px solid #e8edf5;
+}
+
+.booking-field:first-child {
+  padding-left: 0;
+  border-left: none;
+}
+
+.booking-field label {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--heading-color);
+}
+
+.booking-field select,
+.booking-field input {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--muted-color);
+  font-size: 8px;
+  appearance: none;
+}
+
+.booking-swap {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: var(--primary-color);
+  border-radius: 8px;
+  box-shadow: 0 5px 12px rgba(53 99 233 / 25%);
+}
+
+/* TABLET AND DESKTOP */
+@media screen and (min-width: 768px) {
+  .booking-section {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 5%;
+  }
+
+  .booking-card {
+    flex: 1;
+    min-height: 100px;
+    padding: 20px;
+  }
+
+  .booking-heading {
+    margin-bottom: 18px;
+  }
+
+  .booking-heading h3 {
+    font-size: 14px;
+  }
+
+  .booking-fields {
+    gap: 10px;
+  }
+
+  .booking-field label {
+    font-size: 13px;
+  }
+
+  .booking-field select,
+  .booking-field input {
+    font-size: 11px;
+  }
+
+  .booking-swap {
+    position: static;
+    transform: none;
+    flex-shrink: 0;
+  }
+
+  .booking-swap img {
+    width: 15px;
+    height: 15px;
+    object-fit: contain;
+  }
+}
+
+/* POPULAR CAR SECTION */
+.popular-car-section {
+  width: 100%;
+  padding: 24px 16px;
+  overflow: hidden;
+}
+
+/* SECTION HEADING */
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.section-heading h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.section-heading a {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+/* HORIZONTAL CAR LIST */
+.popular-car-list {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-bottom: 8px;
+}
+
+.popular-car-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* INDIVIDUAL CAR CARD */
+.car-card {
+  flex: 0 0 220px;
+  min-width: 0;
+  padding: 16px;
+  background-color: var(--white-color);
+  border-radius: 10px;
+  scroll-snap-align: start;
+}
+
+/* CARD TOP */
+.car-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.car-card-top h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--heading-color);
+  margin-bottom: 4px;
+}
+
+.car-card-top p {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--muted-color);
+}
+
+.favorite-btn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* CAR IMAGE */
+.car-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 105px;
+  margin: 12px 0;
+}
+
+/* CAR SPECIFICATIONS */
+.car-specifications {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.car-spec {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.car-spec span {
+  font-size: 9px;
+  color: var(--muted-color);
+  white-space: nowrap;
+}
+
+/* CARD BOTTOM */
+.car-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+
+.car-price {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--heading-color);
+  white-space: nowrap;
+}
+
+.car-price span {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--muted-color);
+}
+
+.car-price del {
+  display: block;
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--muted-color);
+}
+
+.rent-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 9px 12px;
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* TABLET AND DESKTOP */
+@media screen and (min-width: 768px) {
+  .popular-car-section {
+    padding: 30px 5%;
+  }
+
+  .section-heading h2 {
+    font-size: 18px;
+  }
+
+  .section-heading a {
+    font-size: 14px;
+  }
+
+  .car-card {
+    flex-basis: 260px;
+    padding: 20px;
+  }
+
+  .car-card-top h3 {
+    font-size: 18px;
+  }
+
+  .car-image {
+    height: 130px;
+  }
+
+  .car-spec span {
+    font-size: 11px;
+  }
+
+  .car-price {
+    font-size: 16px;
+  }
+
+  .rent-btn {
+    font-size: 12px;
+    padding: 11px 14px;
+  }
+}
+
+/* ==============================
+   RECOMMENDATION CAR SECTION
+============================== */
+
+.recommendation-section {
+  width: 100%;
+  padding: 20px 16px;
+  background-color: var(--background-color);
+}
+
+/* SECTION HEADING */
+
+.recommendation-section .section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.recommendation-section .section-heading h2 {
+  color: var(--text-color);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* SHOW MORE CARS SECTION */
+
+.show-more-cars {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 20px 16px 30px;
+  background-color: var(--secondary-100);
+}
+
+.show-more-cars .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  background-color: var(--primary-500);
+  color: var(--white);
+  border-radius: 5px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.show-more-cars span {
+  color: var(--secondary-300);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.footer-legal a {
+  color: var(--heading-color);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.footer-column ul li a {
+  color: var(--muted-color);
+  font-size: 12px;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.recommendation-section .section-heading a {
+  color: var(--primary-color);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* CAR LIST - ONE CARD UNDER ANOTHER */
+
+.recommendation-car-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* INDIVIDUAL CAR CARD */
+
+.recommendation-car-list .car-card {
+  width: 100%;
+  min-width: 0;
+  padding: 16px;
+  background-color: var(--white-color);
+  border-radius: 10px;
+}
+
+/* CARD TOP: NAME, TYPE AND FAVOURITE ICON */
+
+.recommendation-car-list .car-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.footer-column h3 {
+  color: var(--heading-color);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.recommendation-car-list .car-card-top h3 {
+  color: var(--heading-color);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.footer-brand p {
+  max-width: 250px;
+  color: var(--muted-color);
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+.recommendation-car-list .car-card-top p {
+  color: var(--muted-color);
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 4px;
+}
+
+/* FAVOURITE BUTTON */
+
+.recommendation-car-list .favorite-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.recommendation-car-list .favorite-btn img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+/* CAR IMAGE */
+
+.recommendation-car-list .car-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 110px;
+  margin-bottom: 16px;
+}
+
+.recommendation-car-list .car-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* CAR SPECIFICATIONS */
+
+.recommendation-car-list .car-specifications {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.recommendation-car-list .car-spec {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.recommendation-car-list .car-spec img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.recommendation-car-list .car-spec span {
+  color: var(--text-color);
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* CARD BOTTOM: PRICE AND RENTAL BUTTON */
+
+.recommendation-car-list .car-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* CURRENT PRICE */
+
+.recommendation-car-list .car-price {
+  color: var(--heading-color);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* PRICE PER DAY */
+
+.recommendation-car-list .car-price span {
+  color: var(--muted-color);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* PREVIOUS PRICE */
+
+.recommendation-car-list .car-price del {
+  display: block;
+  color: var(--muted-color);
+  font-size: 11px;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+/* RENTAL BUTTON */
+.recommendation-car-list .rent-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 14px;
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+.main-footer {
+  width: 100%;
+  padding: 30px 22px 18px;
+  background-color: var(--white-color);
+}
+
+/* FOOTER BRAND */
+
+.footer-brand {
+  margin-bottom: 36px;
+}
+
+.footer-logo {
+  display: inline-block;
+  color: var(--primary-color);
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* FOOTER LINKS */
+
+.footer-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 20px;
+  row-gap: 32px;
+}
+
+/* EACH FOOTER COLUMN */
+
+.footer-column ul {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  list-style: none;
+  padding: 0;
+}
+
+/* COMMUNITY */
+
+.footer-community {
+  grid-column: 1;
+}
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+  margin-top: 38px;
+}
+
+.footer-legal {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+/* COPYRIGHT */
+
+.copyright {
+  color: var(--heading-color);
+  font-size: 9px;
+  font-weight: 500;
+}
+
+/* ==============================
+   DESKTOP FOOTER
+============================== */
+
+@media screen and (min-width: 768px) {
+  .main-footer {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    column-gap: 80px;
+    padding: 60px 60px 30px;
+  }
+
+  /* FOOTER BRAND */
+
+  .footer-brand {
+    margin-bottom: 0;
+  }
+
+  .footer-logo {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .footer-brand p {
+    max-width: 300px;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  /* FOOTER LINKS */
+
+  .footer-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 40px;
+    row-gap: 0;
+  }
+
+  .footer-column h3 {
+    font-size: 18px;
+    margin-bottom: 24px;
+  }
+
+  .footer-column ul {
+    gap: 16px;
+  }
+
+  .footer-column ul li a {
+    font-size: 14px;
+  }
+
+  /* COMMUNITY */
+
+  .footer-community {
+    grid-column: auto;
+  }
+
+  /* FOOTER BOTTOM */
+
+  .footer-bottom {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 60px;
+    padding-top: 30px;
+    border-top: 1px solid var(--border-color);
+  }
+
+  .footer-legal {
+    justify-content: flex-end;
+    gap: 40px;
+    margin-bottom: 0;
+  }
+
+  .copyright {
+    font-size: 13px;
+  }
+}
