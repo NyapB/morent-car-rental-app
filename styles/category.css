@@ -54,6 +54,12 @@
   background: transparent;
 }
 
+.booking-swap img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
 .nav-top-middle button img {
   width: 20px;
   height: 20px;
@@ -184,22 +190,13 @@
   left: 50%;
   transform: translate(-50%, -50%);
   z-index: 5;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   width: 46px;
   height: 46px;
-
   background-color: var(--primary-500);
   border: 3px solid var(--white);
   border-radius: 10px;
-  box-shadow: 0 3px 10px rgba(53, 99, 233, 0.25);
-}
-
-.booking-swap img {
-  width: 20px;
-  height: 20px;
-  object-fit: contain;
+  box-shadow: 0 3px 10px rgba(53 99 233 / 25%);
 }
